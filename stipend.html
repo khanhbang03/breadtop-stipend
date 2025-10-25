@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Careers & Stipend — Breadtop</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="Breadtop logo" class="logo">
+        <span>Breadtop</span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="stipend.html">Careers & Stipend</a>
+        <a href="#" id="contactBtn4">Contact</a>
+      </nav>
+      <button id="navToggle4" class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Join our team — Internship & Stipend</h1>
+    <p>We run a seasonal internship program for bakery assistants and junior bakers. Stipend + hands-on training in production & front-of-house.</p>
+
+    <section class="stipend-info grid two-cols">
+      <div>
+        <h2>Program details</h2>
+        <ul>
+          <li>Duration: 8–12 weeks</li>
+          <li>Hours: 20–30 per week (flexible)</li>
+          <li>Stipend: AUD 350–500 per week (depends on role & hours)</li>
+          <li>Start date: rolling — open applications</li>
+        </ul>
+      </div>
+      <div>
+        <h2>What you’ll learn</h2>
+        <ul>
+          <li>Basic dough handling & fermentation</li>
+          <li>Shaping, scoring, and oven loading</li>
+          <li>Food safety and shop operations</li>
+          <li>Customer service & POS</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="apply">
+      <h2>Apply now</h2>
+      <form id="applyForm">
+        <label>
+          Full name
+          <input type="text" name="name" id="appName" required>
+        </label>
+
+        <label>
+          Email
+          <input type="email" name="email" id="appEmail" required>
+        </label>
+
+        <label>
+          Phone
+          <input type="tel" name="phone" id="appPhone">
+        </label>
+
+        <label>
+          Role interested in
+          <select name="role" id="appRole" required>
+            <option>Bakery Assistant</option>
+            <option>Junior Baker</option>
+            <option>Front of House</option>
+          </select>
+        </label>
+
+        <label>
+          Short cover note (why you want this internship)
+          <textarea name="note" id="appNote" rows="4" required></textarea>
+        </label>
+
+        <button type="submit" class="btn">Submit Application</button>
+        <div id="applyMsg" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p>&copy; <span id="year4"></span> Breadtop</p>
+      </div>
+      <div>
+        <a href="mailto:hello@breadtop.example">hello@breadtop.example</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
